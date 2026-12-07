@@ -45,8 +45,8 @@ stdenv.mkDerivation {
   src = fetchFromGitHub {
     owner = "LMMS";
     repo = "lmms";
-    rev = "4a789813a87726c5347869781a932807a0df2340";
-    hash = "sha256-zGTcmfW1H1a5rc8YnYUd8/laGgvqS4zYdX5PeuxUwaI=";
+    rev = "dc2b71ed99efc3701fb1330cd3b5d709132a0466";
+    hash = "sha256-WIsUcDlFMCJqlsM80ccKKwiZ8ql5zHRXcAvHfWiltok=";
     fetchSubmodules = true;
   };
 
