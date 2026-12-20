@@ -40,13 +40,13 @@ let
 in
 stdenv.mkDerivation {
   pname = "lmms";
-  version = "1.2.2-unstable-2026-12-18";
+  version = "1.2.2-unstable-2026-12-20";
 
   src = fetchFromGitHub {
     owner = "LMMS";
     repo = "lmms";
-    rev = "fd73d5d585d4513d1f94ce37a3137e330d2e30e2";
-    hash = "sha256-XIFzDewzXa0DqeRMI1WjNykzskk3/qZmHDamQJqzOQo=";
+    rev = "ddd993a5a257e24142e3a839fe1d7dc21d665e01";
+    hash = "sha256-jJeq/dGv0/MM+1QeIp3qWhNTiwgbtNx4oJnPIN2i7/8=";
     fetchSubmodules = true;
   };
 
